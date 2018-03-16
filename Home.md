@@ -2,5 +2,5 @@ Create and implement a neural net meshed together with a system of bots.  With t
 
 1. future possible profit margins of business's
 2. index the companies via geolocation
-3. use pandas in order to implement
-4   
+3. use pandas in order to implement and use both pandas and pandas-finance in order to find good companies for future investment
+4.    
